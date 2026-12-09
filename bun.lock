@@ -8,7 +8,7 @@
         "@discordjs/voice": "^0.19.2",
         "@napi-rs/canvas": "^1.2.1",
         "@t3-oss/env-core": "^0.13.11",
-        "arktype": "^3.0.5",
+        "arktype": "^3.0.6",
         "bufferutil": "^4.2.0",
         "discord-hybrid-sharding": "^3.0.1",
         "discord.js": "^14.28.1",
@@ -222,7 +222,7 @@
 
     "@vladfrangu/async_event_emitter": ["@vladfrangu/async_event_emitter@2.4.7", "", {}, "sha512-Xfe6rpCTxSxfbswi/W/Pz7zp1WWSNn4A0eW4mLkQUewCrXXtMj31lCg+iQyTkh/CkusZSq9eDflu7tjEDXUY6g=="],
 
-    "arktype": ["arktype@3.0.5", "", { "bin": { "ark": "out/cli.js" } }, "sha512-AnLCiAfDCSBMyQOkei1Zjd7zjICLjZ/0WVCJPiImuriQbW+l8Rd4sCZrdLxoMugKENH/h7Zlm3/G1s3CKIk4CQ=="],
+    "arktype": ["arktype@3.0.6", "", { "bin": { "ark": "out/cli.js" } }, "sha512-LQRqvx5U2fatyrH9EPCqtv38UFfWAn83jWb7zBjg7ijVJuOuYMdp/qf3yZjaltHI7mnqf84p1pYOM089yKQr2Q=="],
 
     "buffer-from": ["buffer-from@1.1.2", "", {}, "sha512-E+XQCRwSbaaiChtv6k6Dwgc+bx+Bs6vuKJHHl5kox/BaKbhiXzqQOwK4cO22yElGp2OCmjwVhT3HmxgyPGnJfQ=="],
 
