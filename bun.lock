@@ -8,7 +8,7 @@
         "@discordjs/voice": "^0.19.2",
         "@napi-rs/canvas": "^1.2.1",
         "@t3-oss/env-core": "^0.13.11",
-        "arktype": "^3.0.8",
+        "arktype": "^3.0.10",
         "bufferutil": "^4.2.0",
         "discord-hybrid-sharding": "^3.0.1",
         "discord.js": "^14.28.1",
@@ -222,7 +222,7 @@
 
     "@vladfrangu/async_event_emitter": ["@vladfrangu/async_event_emitter@2.4.7", "", {}, "sha512-Xfe6rpCTxSxfbswi/W/Pz7zp1WWSNn4A0eW4mLkQUewCrXXtMj31lCg+iQyTkh/CkusZSq9eDflu7tjEDXUY6g=="],
 
-    "arktype": ["arktype@3.0.8", "", { "bin": { "ark": "out/cli.js" } }, "sha512-Z1sHYwAfwOOfduK5wlvvK2L2Yldv1PsrbgNcehpbCJN9VLmrhiSQUwgkS0P/V4scP3H1++i4TiUfDiK0AfzMyQ=="],
+    "arktype": ["arktype@3.0.10", "", { "bin": { "ark": "out/cli.js" } }, "sha512-PLhv5s5u3eOzejotzP3m8z0s09BL6bui0jPZdB6UcM4tTUSIa4BdelXoCM8L+fElTzqExMw9XHSQniPSUQ6meg=="],
 
     "buffer-from": ["buffer-from@1.1.2", "", {}, "sha512-E+XQCRwSbaaiChtv6k6Dwgc+bx+Bs6vuKJHHl5kox/BaKbhiXzqQOwK4cO22yElGp2OCmjwVhT3HmxgyPGnJfQ=="],
 
@@ -230,7 +230,7 @@
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
-    "discord-api-types": ["discord-api-types@0.38.63", "", {}, "sha512-pF6Qq+htBYCFqIxUWdekF1at2kVVGJ5d1d6n3QkIdLyElofFUOsAsgmfdgs+W7qT5MqnQyLzJRgptJ5i3jDwHg=="],
+    "discord-api-types": ["discord-api-types@0.38.64", "", {}, "sha512-86cY141WU4rnn8sa0wBrfth/p3k5fIxUSu4qAMD1R0gzDWlBfDGEhxT/mk7x4HXQ0SLSp8qpuYebbP6rUgydGg=="],
 
     "discord-hybrid-sharding": ["discord-hybrid-sharding@3.0.1", "", {}, "sha512-a4MhJs9Ga2yiIGEz+Lj0WgBOS785DSqX3PIr/vkOMpqugS1QJk79T8YFvGr26JmOVRAhgqaWE2eUjuekR/8MJA=="],
 
