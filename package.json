@@ -21,11 +21,11 @@
     "@napi-rs/canvas": "^1.2.1",
     "@t3-oss/env-core": "^0.13.11",
     "arktype": "^3.0.11",
-    "bufferutil": "^4.2.0",
+    "bufferutil": "^4.3.0",
     "discord-hybrid-sharding": "^3.0.1",
     "discord.js": "^14.28.1",
     "drizzle-orm": "^0.45.4",
-    "lru-cache": "^11.6.4",
+    "lru-cache": "^11.6.6",
     "pg": "^8.23.1",
     "prettier-plugin-organize-imports": "^4.3.0",
     "reflect-metadata": "^0.2.2"
