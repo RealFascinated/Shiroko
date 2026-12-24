@@ -23,7 +23,7 @@
     "arktype": "^3.0.11",
     "bufferutil": "^4.3.0",
     "discord-hybrid-sharding": "^3.0.1",
-    "discord.js": "^14.28.1",
+    "discord.js": "^14.29.0",
     "drizzle-orm": "^0.45.4",
     "lru-cache": "^11.6.6",
     "pg": "^8.23.1",
